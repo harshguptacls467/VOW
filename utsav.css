@@ -1,0 +1,78 @@
+/* Florals share the hand-inked palette of the palace illustrations. */
+.hero:before,.hero:after,.celebrations-intro:before,.celebrations-intro:after,.invitation:before,.invitation:after{
+ content:"";position:absolute;top:0;left:0;pointer-events:none;width:min(32vw,58vh);aspect-ratio:1;background:url(assets/celebrations/jasmine.webp) left top/contain no-repeat;transform-origin:top left;z-index:1}
+.hero:after,.celebrations-intro:after,.invitation:after{left:auto;right:0;transform:scaleX(-1);transform-origin:center}
+.hero-title,.hero-ornament,.hero-bottom,.invitation-content{z-index:2}
+.nav{background:linear-gradient(180deg,#061b12ee,#081b1288 55%,transparent)!important;text-shadow:0 1px 4px #081a12}
+.nav.is-light{background:linear-gradient(180deg,#fff2dbf5,#fff2db99 56%,transparent)!important;text-shadow:none}
+.hero h1{letter-spacing:-.055em}.hero-title{top:17%}.hero-ornament{top:10.5%}
+.celebrations-intro{position:relative;isolation:isolate;overflow:hidden;padding-block:clamp(100px,12vw,200px);background:radial-gradient(ellipse at center,#fff9e9,#f5e1c5)}
+.celebrations-intro:before,.celebrations-intro:after{width:24vw;z-index:-1}
+.celebrations-intro h2{line-height:.97;font-size:clamp(58px,8vw,130px)}
+.celebrations-intro h2 em{display:block;font-size:1.2em;margin-top:-.08em}
+.celebrations-intro .ornamental-rule{font-size:38px}
+.invitation:before,.invitation:after{width:27vw}
+.confetti,.scenery,.chooser,.event-image figcaption{display:none}
+.pinned{height:670vh;height:670svh;background:#132d20;position:relative}
+.pinned .gallery{height:100vh;height:100svh;position:sticky;top:0;isolation:isolate;overflow:hidden;perspective:1400px}
+.pinned .scenery,.backdrop,.pinned .confetti{display:block;position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.backdrop{background-size:cover;background-position:center;filter:saturate(.8)}
+.scenery:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#081f17f7 0%,#0e281edb 35%,#0d211957 93%),linear-gradient(0deg,#061c15cf,transparent 42%)}
+.backdrop:nth-child(2):after,.backdrop:nth-child(3):after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#4d0b25,#6b173e55)}
+.backdrop:nth-child(3):after{background:#5a19214a}
+.pinned .confetti i{position:absolute;top:-6%;left:var(--x);width:8px;height:15px;background:#efbe79;border-radius:100% 5% 100% 0;animation:fall var(--duration) var(--delay) linear infinite}
+.pinned .confetti i:nth-child(odd){background:#d4746f}
+.pinned .event{display:contents;color:#fff5df}
+.pinned .event:before{display:none}
+.pinned .event-content{position:absolute;left:9%;top:50%;translate:0 -50%;padding:0;width:41%;max-width:none;text-align:left;color:#fff3df;z-index:4}
+.pinned .event-day{color:#ffdb99;margin-bottom:3vh}
+.pinned .event-day strong{font-size:min(9vw,12vh)}
+.pinned .event .eyebrow{color:#f1d5aa}
+.pinned .event h3{font-size:min(9.3vw,15vh);color:#fff2db;line-height:.95;letter-spacing:-.05em;margin:1vh 0 2vh}
+.pinned .event--wedding h3{font-size:min(7.7vw,12vh)}
+.pinned .event h3 em,.pinned .event h3 span{color:#ffda95}
+.pinned .event h3 span{font-size:clamp(19px,2.2vw,32px);margin-top:1vh}
+.pinned .event-description{max-width:385px;margin:0;font-size:clamp(14px,1.15vw,18px);line-height:1.5}
+.pinned .event-details{border-color:#e4b97788;justify-content:flex-start;gap:3vw;margin:3vh 0 0;padding-top:2vh}
+.pinned .event-details span,.pinned .attire span{color:#fdd899}
+.pinned .event-details strong{font-size:clamp(21px,2.1vw,35px)}
+.pinned .attire{margin-top:2vh}
+.pinned .event-image{position:absolute;inset:auto;right:10%;top:49%;translate:0 -50%;height:min(65vh,46vw);width:min(38vw,54vh);min-height:0;max-height:none;padding:clamp(10px,1.1vw,19px);padding-bottom:clamp(39px,5vh,55px);background:#f9edd4;box-shadow:0 35px 65px #0007,0 5px 14px #0005;border-radius:3px;outline:1px solid #ba935d;outline-offset:-6px;transform-origin:50% 75%;will-change:transform}
+.pinned .event-image img,.pinned .event-image picture{object-position:center;height:100%;width:100%;display:block;overflow:hidden;clip-path:inset(0 round 45% 45% 0 0 / 27% 27% 0 0)}
+.pinned .event--sangeet .event-image img{object-position:54% center;clip-path:none}
+.pinned .event-image figcaption{position:absolute;bottom:0;left:0;width:100%;height:clamp(39px,5vh,55px);display:flex;align-items:center;justify-content:space-between;padding:0 6%;background:#f9edd4;color:#66253a;font:600 10px var(--sans);letter-spacing:.17em;text-shadow:none;border-bottom:6px double #d7bd92}
+.pinned figcaption b{font:23px Georgia}
+.pinned .chooser{display:flex;align-items:center;justify-content:center;gap:22px;position:absolute;bottom:4.5%;left:0;right:0;z-index:12;color:#fff3dc;font:italic 25px var(--serif)}
+.chooser i{font-size:11px;color:var(--gold)}
+.chooser a{padding:5px 0;border-bottom:1px solid transparent}
+.chooser a[aria-current],.chooser a:hover{color:#ffda99;border-color:currentColor}
+@media(max-width:800px),(max-aspect-ratio:1/1){
+ .pinned .event-image{top:27%;right:50%;translate:50% -50%;height:min(34svh,72vw);width:min(71vw,41svh);padding:9px 9px 29px;transform-origin:center}
+ .pinned .event-image figcaption{height:29px;font-size:8px}.pinned figcaption b{font-size:17px}
+ .pinned .event-content{left:6%;width:88%;top:68%;text-align:center}
+ .pinned .event h3,.pinned .event--wedding h3{font-size:min(15vw,8svh);margin:.5vh 0 1.3vh}
+ .pinned .event h3 span{display:none}
+ .pinned .event-day{justify-content:center;gap:7px;margin:0 0 1vh}
+ .pinned .event-day strong{font-size:4.8svh}
+ .pinned .event-day span{text-align:left;font-size:9px}
+ .pinned .event .eyebrow{font-size:9px}
+ .pinned .event-description{font-size:clamp(12px,1.65svh,17px);margin:auto;line-height:1.35}
+ .pinned .event-details{justify-content:center;gap:5vw;flex-wrap:nowrap;margin:1.55vh auto 0;padding-top:1.4vh}
+ .pinned .event-details strong{font-size:clamp(17px,4.9vw,25px)}
+ .pinned .event-details span{font-size:9px}.pinned .attire{margin-top:1.4vh;font-size:11px}
+ .pinned .chooser{bottom:3%;font-size:21px;gap:13px}
+ .scenery:after{background:linear-gradient(0deg,#071b13f7 0%,#0e251ce5 49%,#11241a70 100%)}
+ .hero:before,.hero:after,.invitation:before,.invitation:after,.celebrations-intro:before,.celebrations-intro:after{width:40vw}
+ .hero-title{top:23%}.hero-ornament{top:15%}
+ .hero h1{font-size:14vw}
+}
+@media(max-height:700px){.pinned .attire{display:none}.pinned .event-description{font-size:13px}.pinned .event-day{margin-bottom:1vh}}
+@media(prefers-reduced-motion:reduce){.confetti{display:none!important}}
+html{scroll-padding-top:0}
+.pinned .event-image{top:calc(49% - min(32.5vh,23vw));translate:none}
+.pinned .event-image>img{clip-path:none}
+.pinned .event-image>picture,.pinned .event-image>img{border-radius:46% 46% 0 0/27% 27% 0 0}
+.pinned .event--sangeet .event-image>img{border-radius:0}
+@media(max-width:800px),(max-aspect-ratio:1/1){
+ .pinned .event-image{top:calc(27% - min(17svh,36vw));right:calc(50% - min(35.5vw,20.5svh))}
+}

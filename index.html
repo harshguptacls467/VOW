@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#153b29">
+  <meta name="description" content="Aarav and Meera invite you to a royal wedding celebration in Jaipur.">
+  <title>The Vow · Aarav & Meera | Jaipur</title>
+  <link rel="preload" as="image" href="assets/poster/meeting.jpg" media="(min-width:681px)">
+  <link rel="preload" as="image" href="assets/poster-mobile/meeting.jpg" media="(max-width:680px)">
+  <link rel="stylesheet" href="assets/vendor/lenis.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="assets/vendor/gsap.min.js"></script>
+  <script defer src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script defer src="assets/vendor/lenis.min.js"></script>
+  <script defer src="app.js?v=5"></script>
+  <link rel="stylesheet" href="utsav.css">
+  <link rel="stylesheet" href="dastaan.css">
+  <link rel="stylesheet" href="print.css?v=5">
+</head>
+
+<body>
+  <a href="#celebrations" class="skip">Skip to wedding details</a>
+  <header class="nav" id="nav">
+    <a class="monogram" href="#home" aria-label="Return to beginning"><span>A<i>&amp;</i>M</span><span
+        class="monogram-label">THE VOW</span></a>
+    <nav aria-label="Wedding navigation"><a href="#story">Our story</a><a href="#celebrations">Celebrations</a><a
+        class="nav-invite" href="#invitation">Invitation <span>↗</span></a></nav>
+  </header>
+  <audio id="flute" preload="none" loop src="assets/flute.mp3"></audio><button id="music" aria-pressed="false"
+    aria-label="Play Jashn-E-Bahaaraa instrumental"><i></i><i></i><i></i><i></i><span>Sound off</span></button>
+  <main id="home">
+    <section class="hero" data-theme="dark" aria-labelledby="hero-title">
+      <div class="hero-art">
+        <picture>
+          <source media="(max-width:680px)" srcset="assets/poster-mobile/meeting.jpg"><img
+            src="assets/poster/meeting.jpg" alt="" fetchpriority="high">
+        </picture>
+      </div>
+      <div class="hero-vignette"></div>
+      <div class="hero-ornament" aria-hidden="true"><span>✧</span><span>❋</span><span>✧</span></div>
+      <div class="hero-title">
+        <p class="eyebrow">The wedding of</p>
+        <h1 id="hero-title"><span>Aarav</span><em>&amp;</em><span>Meera</span></h1>
+        <p class="hero-date">12 – 14 FEBRUARY 2027 <span>✦</span> JAIPUR, INDIA</p>
+      </div>
+      <div class="hero-bottom"><a class="hero-cta" href="#story">Open the gates <span>↓</span></a></div>
+      <div class="petals" aria-hidden="true"></div>
+    </section>
+    <section class="cinema cinema--entrance" id="story" data-theme="dark" data-scene="entrance">
+      <div class="sticky">
+        <div class="film-frame">
+          <picture>
+            <source media="(max-width:680px)" srcset="assets/poster-mobile/entrance.jpg"><img
+              src="assets/poster/entrance.jpg" loading="lazy" alt="">
+          </picture><video playsinline muted preload="none" aria-hidden="true"></video>
+        </div>
+        <div class="cinema-shade"></div>
+        <div class="entrance-heading"><span class="eyebrow">The beginning</span>
+          <h2>Beyond these doors,<br><em>a beautiful tomorrow.</em></h2>
+        </div>
+        <div class="corner-note">Every great story begins<br>with an open door. <span>✦</span></div>
+      </div>
+    </section>
+    <section class="letter-section" id="letter" data-theme="light" data-scene="invitation">
+      <div class="letter-art">
+        <picture>
+          <source media="(max-width:680px)" srcset="assets/poster-mobile/invitation.jpg"><img loading="lazy"
+            src="assets/poster/invitation.jpg" alt="">
+        </picture><video playsinline muted preload="none" aria-hidden="true"></video>
+      </div>
+      <div class="stationery"><small>शुभ विवाह</small><b>Aarav<br><em>&amp;</em><br>Meera</b><small>14 · 02 ·
+          27<br>JAIPUR</small></div>
+      <div class="letter-content">
+        <span class="floral-mark" aria-hidden="true">❦</span>
+        <p class="eyebrow">Together with our families</p>
+        <h2>Come to <em>our wedding.</em></h2>
+        <p class="letter-teaser">Dear family and friends, we’d love you to join us for the pheras and stay for dinner
+          under the stars.</p>
+        <p class="where">Sunday, 14 February 2027 · 5 pm<br>The Ivory Courtyard, Jaipur</p>
+        <button type="button" class="seal-button" id="open-letter" aria-expanded="false"
+          aria-controls="letter-message"><span class="seal">A<i>&amp;</i>M</span><span class="seal-label">A letter from
+            us <span>↗</span></span></button>
+        <div class="letter-message" id="letter-message" hidden>
+          <p class="letter-greeting">Dear family &amp; friends,</p>
+          <p>We can already picture you in the courtyard, calling us over for one more photograph. Please join us in
+            Jaipur for three days of music, mehndi and time together. We’ll save you a place at the mandap.</p>
+          <p class="signature">Aarav &amp; Meera</p>
+          <button type="button" class="text-button" id="close-letter">Fold the note ↑</button>
+        </div>
+      </div>
+    </section>
+    <section class="cinema portrait-scene" data-theme="light" data-scene="bride-preparation">
+      <div class="sticky">
+        <div class="portrait-layout">
+          <div class="film-frame arch-frame">
+            <picture>
+              <source media="(max-width:680px)" srcset="assets/poster-mobile/bride-preparation.jpg"><img
+                src="assets/poster/bride-preparation.jpg" loading="lazy" alt="Meera preparing for the wedding">
+            </picture><video playsinline muted preload="none" aria-hidden="true"></video>
+          </div>
+          <div class="portrait-copy">
+            <div class="ornamental-rule">✦</div>
+            <p class="eyebrow">The little things</p>
+            <h2>The quiet<br>before <em>the joy.</em></h2>
+            <p>A thousand tiny moments. A little anticipation. A day to remember.</p><span
+              class="portrait-name">Meera</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="cinema cinema--bride" data-theme="dark" data-scene="bride-arrival">
+      <div class="sticky">
+        <div class="film-frame">
+          <picture>
+            <source media="(max-width:680px)" srcset="assets/poster-mobile/bride-arrival.jpg"><img
+              src="assets/poster/bride-arrival.jpg" loading="lazy" alt="Meera walks through the palace courtyard">
+          </picture><video playsinline muted preload="none" aria-hidden="true"></video>
+        </div>
+        <div class="cinema-shade"></div>
+        <div class="scene-copy scene-copy--left">
+          <p class="eyebrow">Meera</p>
+          <h2>A swirl of <em>red.</em></h2>
+        </div>
+      </div>
+    </section>
+    <section class="cinema cinema--groom" data-theme="dark" data-scene="groom-arrival">
+      <div class="sticky">
+        <div class="film-frame">
+          <picture>
+            <source media="(max-width:680px)" srcset="assets/poster-mobile/groom-arrival.jpg"><img
+              src="assets/poster/groom-arrival.jpg" loading="lazy" alt="Aarav walks towards the courtyard">
+          </picture><video playsinline muted preload="none" aria-hidden="true"></video>
+        </div>
+        <div class="cinema-shade"></div>
+        <div class="scene-copy scene-copy--left">
+          <p class="eyebrow">Aarav</p>
+          <h2>A glimpse of <em>green.</em></h2>
+        </div>
+      </div>
+    </section>
+    <section class="cinema cinema--meeting" data-theme="dark" data-scene="meeting">
+      <div class="sticky">
+        <div class="film-frame">
+          <picture>
+            <source media="(max-width:680px)" srcset="assets/poster-mobile/meeting.jpg"><img
+              src="assets/poster/meeting.jpg" loading="lazy" alt="Aarav and Meera meet in the courtyard">
+          </picture><video playsinline muted preload="none" aria-hidden="true"></video>
+        </div>
+        <div class="cinema-shade"></div>
+        <div class="scene-copy scene-copy--center">
+          <p class="eyebrow">Two paths, one promise</p>
+          <h2>Across the <em>courtyard.</em></h2>
+        </div>
+      </div>
+    </section>
+    <section class="cinema cinema--ceremony" data-theme="dark" data-scene="ceremony">
+      <div class="sticky">
+        <div class="film-frame">
+          <picture>
+            <source media="(max-width:680px)" srcset="assets/poster-mobile/ceremony.jpg"><img
+              src="assets/poster/ceremony.jpg" loading="lazy" alt="The couple approaches the flower-covered mandap">
+          </picture><video playsinline muted preload="none" aria-hidden="true"></video>
+        </div>
+        <div class="cinema-shade"></div>
+        <div class="scene-copy scene-copy--center">
+          <p class="eyebrow">With the people we love</p>
+          <h2>Seven steps. <em>One promise.</em></h2>
+        </div>
+      </div>
+    </section>
+    <section class="cinema cinema--finale" data-theme="dark" data-scene="finale">
+      <div class="sticky">
+        <div class="film-frame">
+          <picture>
+            <source media="(max-width:680px)" srcset="assets/poster-mobile/finale.jpg"><img
+              src="assets/poster/finale.jpg" loading="lazy"
+              alt="A floral mandap and reflecting pool in a palace courtyard">
+          </picture><video playsinline muted preload="none" aria-hidden="true"></video>
+        </div>
+        <div class="cinema-shade"></div>
+        <div class="finale-copy">
+          <p class="eyebrow">Let the festivities begin</p>
+          <h2>Days of <em>celebration.</em></h2>
+        </div>
+      </div>
+    </section>
+    <section class="celebrations" id="celebrations" data-theme="light" aria-labelledby="celebrations-title">
+      <div class="celebrations-intro">
+        <div class="ornamental-rule">❦</div>
+        <p class="eyebrow">12–14 February 2027 · Jaipur</p>
+        <h2 id="celebrations-title">Days of <em>celebration.</em></h2>
+        <p>Come for the mehndi. Stay for the dancing. Be there when we take our vows.</p>
+        <p class="schedule-note">Sample schedule · final details to be confirmed.</p>
+        <nav class="event-jump" aria-label="Celebration events"><a href="#mehndi">Mehndi <span>12</span></a><a
+            href="#sangeet">Sangeet <span>13</span></a><a href="#wedding">Wedding <span>14</span></a></nav>
+      </div>
+      <div class="runway">
+        <div class="gallery">
+          <div class="scenery" aria-hidden="true"></div>
+          <div class="confetti" aria-hidden="true"></div>
+          <article class="event event--mehndi" id="mehndi" data-theme="light">
+            <div class="event-content">
+              <div class="event-day"><strong>12</strong><span>FEB<br>FRIDAY</span></div>
+              <p class="eyebrow">Afternoon of colour</p>
+              <h3>Mehndi<span>मेहंदी</span></h3>
+              <p class="event-description">Come early for the henna. Stay for chai, marigolds and a courtyard full of
+                cousins.</p>
+              <div class="event-details">
+                <div><span>TIME</span><strong>4:00 PM</strong></div>
+                <div><span>VENUE</span><strong>The Courtyard, Jaipur</strong></div>
+              </div>
+              <p class="attire"><span>●</span> Dress in festive colours</p>
+            </div>
+            <figure class="event-image"><img src="assets/celebrations/mehndi.jpg" loading="lazy"
+                alt="Henna and marigolds at an illustrated palace celebration"
+                data-fallback="assets/poster/bride-preparation.jpg"></figure>
+          </article>
+          <article class="event event--sangeet" id="sangeet" data-theme="dark">
+            <figure class="event-image"><img src="assets/celebrations/sangeet.jpg" loading="lazy"
+                alt="An illuminated evening celebration in a palace courtyard" data-fallback="assets/poster/finale.jpg">
+            </figure>
+            <div class="event-content">
+              <div class="event-day"><strong>13</strong><span>FEB<br>SATURDAY</span></div>
+              <p class="eyebrow">Under the stars</p>
+              <h3>Sangeet<span>संगीत</span></h3>
+              <p class="event-description">Pick a side for the family dance-off. By the last song, we’ll all be on the
+                same team.</p>
+              <div class="event-details">
+                <div><span>TIME</span><strong>7:00 PM</strong></div>
+                <div><span>VENUE</span><strong>The Courtyard, Jaipur</strong></div>
+              </div>
+              <p class="attire"><span>●</span> Evening festive attire</p>
+            </div>
+          </article>
+          <article class="event event--wedding" id="wedding" data-theme="light">
+            <div class="event-content">
+              <div class="event-day"><strong>14</strong><span>FEB<br>SUNDAY</span></div>
+              <p class="eyebrow">The sacred promise</p>
+              <h3>The <em>Wedding</em><span>विवाह</span></h3>
+              <p class="event-description">Please join us for the pheras at sunset, followed by a family dinner.</p>
+              <div class="event-details">
+                <div><span>TIME</span><strong>5:00 PM</strong></div>
+                <div><span>VENUE</span><strong>The Ivory Courtyard, Jaipur</strong></div>
+              </div>
+              <p class="attire"><span>●</span> Indian wedding attire</p>
+            </div>
+            <figure class="event-image">
+              <picture>
+                <source media="(max-width:680px)" srcset="assets/poster-mobile/ceremony.jpg"><img
+                  src="assets/poster/ceremony.jpg" loading="lazy"
+                  alt="Aarav and Meera at the flower-covered wedding mandap">
+              </picture>
+            </figure>
+          </article>
+          <nav class="chooser" aria-label="Choose an event"><a href="#mehndi">Mehndi</a><i>✦</i><a
+              href="#sangeet">Sangeet</a><i>✦</i><a href="#wedding">Wedding</a></nav>
+        </div>
+      </div>
+    </section>
+    <section class="invitation" id="invitation" data-theme="dark" aria-labelledby="invite-heading">
+      <div class="invitation-art"></div>
+      <div class="invitation-content">
+        <div class="crest" aria-hidden="true">A<span>&amp;</span>M</div>
+        <p class="eyebrow">Together with their families</p>
+        <p class="invite-intro">Request the pleasure of your company<br>at the wedding of</p>
+        <h2 id="invite-heading">Aarav <em>&amp;</em> Meera</h2>
+        <div class="ornamental-rule">❦</div>
+        <p class="date-large">14 February 2027</p>
+        <p class="venue">The Ivory Courtyard · Jaipur, India</p>
+        <div class="invite-links"><button type="button" id="calendar">Save the date <span>↓</span></button><a
+            href="#letter">Read our note <span>↗</span></a></div>
+        <a class="restart" href="#home">Return to the beginning ↑</a>
+        <p class="placeholder">Concept invitation · names, dates, venue and timings are sample details.</p>
+      </div>
+    </section>
+    <footer data-theme="light">
+      <div><span class="footer-symbol">❦</span>
+        <p>See you at the celebration.</p><span class="signature">Aarav &amp; Meera</span>
+      </div><a href="#home" class="back-top">Back to the beginning ↑</a>
+    </footer>
+  </main>
+  <noscript>
+    <style>
+      .letter-message[hidden] {
+        display: block !important
+      }
+
+      .seal-button,
+      .text-button {
+        display: none !important
+      }
+    </style>
+  </noscript>
+</body>
+
+</html>
